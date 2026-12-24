@@ -25,7 +25,7 @@ Some of the things I've added include:
 - An in-game store with unlockable cosmetics.
 - Local leaderboards and player statistics.
 
-**[Download Rocky 1.0.0](https://github.com/Taj1624/Rocky/releases/tag/v1.0.0)**
+**[Download Rocky 1.0.1](https://github.com/Taj1624/Rocky/releases/tag/v1.0.1)**
 
 ## Tools I Use
 
